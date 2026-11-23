@@ -223,6 +223,13 @@ make build_docs          # clone ondewo-protoc-gen-doc-action@master, docker bui
 make clean_docs_builder  # ALWAYS finish with this; see the untracked-clone note below
 ```
 
+**A file, service, message or enum description is one paragraph per source line.** protoc-gen-doc renders them
+with `{{p .Description}}`, which starts a new paragraph at every newline, so a description wrapped at 120
+characters is published broken mid-sentence (field, enum-value and method comments are inserted raw and wrap
+freely). `make doc_rendering_check` enforces it (a step of this workflow, before the docs are generated, and a
+prerequisite of `make release`), `make doc_rendering_fix` reflows; rules and the `&#10;` convention inside `<pre>`:
+`doc_rendering/README.md`.
+
 What is sharp about it, all of it observed while running the above:
 
 - **The gate is "protoc succeeds", NOT "`docs/` is up to date".** `entrypoint.sh` only writes files; nothing
