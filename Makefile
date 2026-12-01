@@ -90,6 +90,15 @@ help: ## Print usage info about help targets
 makefile_chapters: ## Shows all sections of Makefile
 	@echo `cat Makefile| grep "########################################################" -A 1 | grep -v "########################################################"`
 
+# protoc-gen-doc renders file, service, message and enum descriptions with `{{p .Description}}`, which starts a
+# new paragraph at EVERY newline: a description wrapped across source lines renders broken mid-sentence on the
+# published page. These descriptions keep one paragraph per source line (doc_rendering/README.md).
+doc_rendering_check: ## Check that every p-rendered proto description keeps one paragraph per source line
+	@python3 doc_rendering/reflow_proto_docs.py --check ondewo/sip/*.proto
+
+doc_rendering_fix: ## Reflow the p-rendered proto descriptions to one paragraph per source line
+	@python3 doc_rendering/reflow_proto_docs.py ondewo/sip/*.proto
+
 build_docs: ## Build documentation locally using the same Docker image as CI/CD
 	@echo "Building documentation using ondewo-protoc-gen-doc-action..."
 	@if [ ! -d ".tmp-protoc-gen-doc-action" ]; then \
@@ -176,7 +185,7 @@ update_githubio:
 # bare form on 4.3. Nothing in this makefile is written to be parallel-safe, so it costs nothing.
 .NOTPARALLEL:
 
-release: create_release_branch create_release_tag build_and_release_to_github_via_docker ## Automate the entire release process
+release: doc_rendering_check create_release_branch create_release_tag build_and_release_to_github_via_docker ## Automate the entire release process
 	@echo "Release Finished"
 
 create_release_branch: ## Create Release Branch and push it to origin

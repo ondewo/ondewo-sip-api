@@ -54,6 +54,11 @@ jobs:
       - name: Provide the include path the doc action expects
         run: mkdir -p googleapis
 
+      - name: Check that the published proto descriptions render as paragraphs
+        # protoc-gen-doc's `p` filter starts a paragraph at every newline of a file/service/message/enum
+        # description; see doc_rendering/README.md.
+        run: make doc_rendering_check
+
       - name: Generate documentation from ONDEWO proto files 🔧
         # Pinned to a commit: the action has no release tags, and @master ran whatever was pushed there last.
         uses: ondewo/ondewo-protoc-gen-doc-action@e5c0309e0d9f680888d5b29349569e4c8bb48cac # master as of 2021-06-29
