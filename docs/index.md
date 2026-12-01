@@ -59,8 +59,9 @@
 <a name="ondewo.sip.AnsweringMachineDetectionResult"></a>
 
 ### AnsweringMachineDetectionResult
-<p>Result of the answering machine detection (AMD) of an outbound call</p>
-<p>Carries identifiers from closed vocabularies only: never audio, transcript text or a phone number</p>
+Result of the answering machine detection (AMD) of an outbound call
+
+Carries identifiers from closed vocabularies only: never audio, transcript text or a phone number
 
 
 | Field | Type | Label | Description |
@@ -82,7 +83,7 @@
 <a name="ondewo.sip.SipCallAudioConfig"></a>
 
 ### SipCallAudioConfig
-<p>Configuration of a <code>SipStreamCallAudio</code> stream. Must be the first request of the stream</p>
+Configuration of a <code>SipStreamCallAudio</code> stream. Must be the first request of the stream
 
 
 | Field | Type | Label | Description |
@@ -102,7 +103,7 @@
 <a name="ondewo.sip.SipCallAudioEnded"></a>
 
 ### SipCallAudioEnded
-<p>Sent once when a <code>SipStreamCallAudio</code> stream ends normally</p>
+Sent once when a <code>SipStreamCallAudio</code> stream ends normally
 
 
 | Field | Type | Label | Description |
@@ -118,7 +119,7 @@
 <a name="ondewo.sip.SipCallAudioFrame"></a>
 
 ### SipCallAudioFrame
-<p>One frame of call audio</p>
+One frame of call audio
 
 
 | Field | Type | Label | Description |
@@ -134,7 +135,7 @@
 <a name="ondewo.sip.SipCallAudioRequest"></a>
 
 ### SipCallAudioRequest
-<p>Request of <code>SipStreamCallAudio</code></p>
+Request of <code>SipStreamCallAudio</code>
 
 
 | Field | Type | Label | Description |
@@ -151,7 +152,7 @@
 <a name="ondewo.sip.SipCallAudioResponse"></a>
 
 ### SipCallAudioResponse
-<p>Response of <code>SipStreamCallAudio</code></p>
+Response of <code>SipStreamCallAudio</code>
 
 
 | Field | Type | Label | Description |
@@ -169,7 +170,7 @@
 <a name="ondewo.sip.SipCallAudioStarted"></a>
 
 ### SipCallAudioStarted
-<p>Sent once when a <code>SipStreamCallAudio</code> stream is connected</p>
+Sent once when a <code>SipStreamCallAudio</code> stream is connected
 
 
 | Field | Type | Label | Description |
@@ -187,7 +188,7 @@
 <a name="ondewo.sip.SipCallAudioStats"></a>
 
 ### SipCallAudioStats
-<p>Counters of a <code>SipStreamCallAudio</code> stream, sent periodically</p>
+Counters of a <code>SipStreamCallAudio</code> stream, sent periodically
 
 
 | Field | Type | Label | Description |
@@ -206,12 +207,9 @@
 <a name="ondewo.sip.SipDelegatedTransfer"></a>
 
 ### SipDelegatedTransfer
-<p>A transfer that the in-container speech-to-speech pipeline asked for and the container handed to a client instead
-of sending it (see <code>SipTransferDelegation</code>). Call-scoped: empty when no transfer is parked, when no call
-is ongoing, and after the call ended.</p>
-<p><code>SipGetSipStatus</code>, <code>SipGetSipStatusHistory</code> and every other response report only
-<code>request_id</code>, <code>requested_at</code> and <code>target_is_phone_number</code>. The target and the headers
-are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.</p>
+A transfer that the in-container speech-to-speech pipeline asked for and the container handed to a client instead of sending it (see <code>SipTransferDelegation</code>). Call-scoped: empty when no transfer is parked, when no call is ongoing, and after the call ended.
+
+<code>SipGetSipStatus</code>, <code>SipGetSipStatusHistory</code> and every other response report only <code>request_id</code>, <code>requested_at</code> and <code>target_is_phone_number</code>. The target and the headers are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 
 
 | Field | Type | Label | Description |
@@ -246,7 +244,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipEndCallRequest"></a>
 
 ### SipEndCallRequest
-<p>Ends an ongoing call of the active SIP session of the active SIP account</p>
+Ends an ongoing call of the active SIP session of the active SIP account
 
 
 | Field | Type | Label | Description |
@@ -263,7 +261,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipPlayWavFilesRequest"></a>
 
 ### SipPlayWavFilesRequest
-<p>Plays a list of wav files</p>
+Plays a list of wav files
 
 
 | Field | Type | Label | Description |
@@ -278,7 +276,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipRegisterAccountRequest"></a>
 
 ### SipRegisterAccountRequest
-<p>Request for registering a SIP account at a SIP server</p>
+Request for registering a SIP account at a SIP server
 
 
 | Field | Type | Label | Description |
@@ -296,7 +294,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipReportAnsweringMachineDetectedRequest"></a>
 
 ### SipReportAnsweringMachineDetectedRequest
-<p>Reports the verdict of the answering machine detection of the ongoing outgoing call</p>
+Reports the verdict of the answering machine detection of the ongoing outgoing call
 
 
 | Field | Type | Label | Description |
@@ -311,7 +309,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipSendDtmfRequest"></a>
 
 ### SipSendDtmfRequest
-<p>Request of <code>SipSendDtmf</code></p>
+Request of <code>SipSendDtmf</code>
 
 
 | Field | Type | Label | Description |
@@ -326,7 +324,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipSetCallMediaControlRequest"></a>
 
 ### SipSetCallMediaControlRequest
-<p>Request of <code>SipSetCallMediaControl</code></p>
+Request of <code>SipSetCallMediaControl</code>
 
 
 | Field | Type | Label | Description |
@@ -345,7 +343,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipStartCallRequest"></a>
 
 ### SipStartCallRequest
-<p>Request to start the call with the active SIP session of the active SIP account</p>
+Request to start the call with the active SIP session of the active SIP account
 
 
 | Field | Type | Label | Description |
@@ -377,7 +375,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipStartSessionRequest"></a>
 
 ### SipStartSessionRequest
-<p>Request for starting a new SIP session for a specified account</p>
+Request for starting a new SIP session for a specified account
 
 
 | Field | Type | Label | Description |
@@ -393,7 +391,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipStatus"></a>
 
 ### SipStatus
-<p>Status information for a SIP account, session, or call</p>
+Status information for a SIP account, session, or call
 
 
 | Field | Type | Label | Description |
@@ -442,7 +440,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipStatusHistoryResponse"></a>
 
 ### SipStatusHistoryResponse
-<p>History of SIP status</p>
+History of SIP status
 
 
 | Field | Type | Label | Description |
@@ -457,7 +455,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipTransferCallRequest"></a>
 
 ### SipTransferCallRequest
-<p>Request for transferring a call with or without headers</p>
+Request for transferring a call with or without headers
 
 
 | Field | Type | Label | Description |
@@ -492,8 +490,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.SipWarmTransferOutcomeNotice"></a>
 
 ### SipWarmTransferOutcomeNotice
-<p>One-shot notice of a warm-transfer outcome for the bot. The pipeline tells the caller at most once per
-<code>request_id</code> and call. Carries no reason text the target gave</p>
+One-shot notice of a warm-transfer outcome for the bot. The pipeline tells the caller at most once per <code>request_id</code> and call. Carries no reason text the target gave
 
 
 | Field | Type | Label | Description |
@@ -515,7 +512,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.AnsweringMachineDetectionResult.ActionTaken"></a>
 
 ### AnsweringMachineDetectionResult.ActionTaken
-<p>What was done because of the verdict</p>
+What was done because of the verdict
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -530,7 +527,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.AnsweringMachineDetectionResult.Cause"></a>
 
 ### AnsweringMachineDetectionResult.Cause
-<p>Evidence that led to the verdict</p>
+Evidence that led to the verdict
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -549,7 +546,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.AnsweringMachineDetectionResult.Verdict"></a>
 
 ### AnsweringMachineDetectionResult.Verdict
-<p>Who or what answered the call</p>
+Who or what answered the call
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -568,8 +565,7 @@ are filled ONLY in the response of a <code>SIP_TRANSFER_DELEGATION_CLAIM</code>.
 <a name="ondewo.sip.MediaControlOwner"></a>
 
 ### MediaControlOwner
-<p>Owner of a media control hold. Each owner holds its own mute and pause; releasing one owner's hold never releases
-another owner's</p>
+Owner of a media control hold. Each owner holds its own mute and pause; releasing one owner's hold never releases another owner's
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -582,7 +578,7 @@ another owner's</p>
 <a name="ondewo.sip.MediaControlSetting"></a>
 
 ### MediaControlSetting
-<p>Desired setting of one media control flag</p>
+Desired setting of one media control flag
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -595,7 +591,7 @@ another owner's</p>
 <a name="ondewo.sip.SipCallAudioEndReason"></a>
 
 ### SipCallAudioEndReason
-<p>Why a <code>SipStreamCallAudio</code> stream ended</p>
+Why a <code>SipStreamCallAudio</code> stream ended
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -612,7 +608,7 @@ another owner's</p>
 <a name="ondewo.sip.SipCallAudioMode"></a>
 
 ### SipCallAudioMode
-<p>Mode of a <code>SipStreamCallAudio</code> stream</p>
+Mode of a <code>SipStreamCallAudio</code> stream
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -625,7 +621,7 @@ another owner's</p>
 <a name="ondewo.sip.SipEndCallRequest.EndCallReason"></a>
 
 ### SipEndCallRequest.EndCallReason
-<p>Why the call is being ended</p>
+Why the call is being ended
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -672,17 +668,11 @@ Types of status
 <a name="ondewo.sip.SipTransferDelegation"></a>
 
 ### SipTransferDelegation
-<p>How a <code>SipTransferCall</code> handles a transfer that the container parked in
-<code>SipStatus.delegated_transfer</code> instead of sending it.</p>
-<p>Every value other than <code>SIP_TRANSFER_DELEGATION_UNSPECIFIED</code> requires the
-<code>x-ondewo-sip-call-control-token</code> metadatum (otherwise <code>CallControlUnauthenticated</code>) and the
-<code>x-ondewo-expected-call-id</code> metadatum naming the ongoing call (missing or different:
-<code>CallScopeMismatch</code>), plus <code>delegated_request_id</code> (otherwise
-<code>DelegatedRequestMismatch</code>). Refusals are RETURNED in <code>exception_name</code> /
-<code>description</code> and never assigned to the shared status.</p>
-<p>A parked transfer that is neither claimed nor ended within <code>SIP_TRANSFER_DELEGATION_CLAIM_TIMEOUT_S</code> is
-dropped WITHOUT a REFER, and the pipeline is told with <code>SIP_WARM_TRANSFER_OUTCOME_DELEGATION_EXPIRED</code>. A
-claimed transfer never expires.</p>
+How a <code>SipTransferCall</code> handles a transfer that the container parked in <code>SipStatus.delegated_transfer</code> instead of sending it.
+
+Every value other than <code>SIP_TRANSFER_DELEGATION_UNSPECIFIED</code> requires the <code>x-ondewo-sip-call-control-token</code> metadatum (otherwise <code>CallControlUnauthenticated</code>) and the <code>x-ondewo-expected-call-id</code> metadatum naming the ongoing call (missing or different: <code>CallScopeMismatch</code>), plus <code>delegated_request_id</code> (otherwise <code>DelegatedRequestMismatch</code>). Refusals are RETURNED in <code>exception_name</code> / <code>description</code> and never assigned to the shared status.
+
+A parked transfer that is neither claimed nor ended within <code>SIP_TRANSFER_DELEGATION_CLAIM_TIMEOUT_S</code> is dropped WITHOUT a REFER, and the pipeline is told with <code>SIP_WARM_TRANSFER_OUTCOME_DELEGATION_EXPIRED</code>. A claimed transfer never expires.
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -696,7 +686,7 @@ claimed transfer never expires.</p>
 <a name="ondewo.sip.SipWarmTransferOutcome"></a>
 
 ### SipWarmTransferOutcome
-<p>Outcome of a warm transfer that the bot tells the caller</p>
+Outcome of a warm transfer that the bot tells the caller
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -710,7 +700,7 @@ claimed transfer never expires.</p>
 <a name="ondewo.sip.SipWarmTransferOutcomeNoticeStatus"></a>
 
 ### SipWarmTransferOutcomeNoticeStatus
-<p>Answer of the speech-to-speech pipeline to a <code>SipWarmTransferOutcomeNotice</code></p>
+Answer of the speech-to-speech pipeline to a <code>SipWarmTransferOutcomeNotice</code>
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -730,9 +720,9 @@ claimed transfer never expires.</p>
 <a name="ondewo.sip.Sip"></a>
 
 ### Sip
-<p>ONDEWO-SIP API available at <a href="https://github.com/ondewo/ondewo-sip-api">GitHub</a></p>
+ONDEWO-SIP API available at <a href="https://github.com/ondewo/ondewo-sip-api">GitHub</a>
 
-<p>SIP LifeCycle is explained at <a href="https://thanhloi2603.wordpress.com/2017/06/10/sip-lifecycle-overview/">here</a></p>
+SIP LifeCycle is explained at <a href="https://thanhloi2603.wordpress.com/2017/06/10/sip-lifecycle-overview/">here</a>
 
 | Method Name | Request Type | Response Type | Description |
 | ----------- | ------------ | ------------- | ------------|
